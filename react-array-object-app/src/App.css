@@ -1,0 +1,46 @@
+.container1{
+  width:100%;
+  background-color: rgb(175, 235, 135);
+  margin: 20px auto;
+  padding:20px;
+  border-radius:10px;
+}
+.container1 h1{
+  text-align: center;
+  margin-bottom:20px; 
+}
+.box{
+  width:100%;
+  display: flex;
+  align-items: center;
+  justify-content: start;
+  gap: 20px;
+}
+.box p{
+  padding:10px 20px;
+  background-color: rgb(210, 23, 23);
+  border-radius:5px;
+  font-weight: bold;
+}
+.container2{
+  width:50%;
+  background-color: rgb(219, 25, 28);
+  margin: 20px auto;
+  padding:20px;
+  border-radius:10px;
+}
+.container2 h2{
+  text-align: center;
+  margin-bottom:20px;
+}
+.box1{
+  width:100%;
+  display: flex;
+  flex-direction: column;
+  align-items: start;
+  justify-content: start;
+}
+.box1 label{
+  border-radius:5px;
+  font-weight: bold;
+}
